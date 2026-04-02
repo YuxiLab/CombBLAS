@@ -1,0 +1,21 @@
+[package]
+name = "combblas"
+version = "0.1.0"
+edition = "2021"
+description = "Combinatorial BLAS: distributed-memory parallel sparse linear algebra library for graph analytics"
+license = "BSD-3-Clause"
+
+[dependencies]
+mpi = { version = "0.8", features = ["derive"], optional = true }
+num-traits = "0.2"
+serde = { version = "1", features = ["derive"], optional = true }
+rand = "0.8"
+log = "0.4"
+
+[features]
+default = []
+distributed = ["mpi"]
+serialization = ["serde"]
+
+[dev-dependencies]
+approx = "0.5"
