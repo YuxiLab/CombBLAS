@@ -59,7 +59,7 @@
 #include "promote.h"
 #include "Isect.h"
 #include "HeapEntry.h"
-#include "SpImpl.h"
+#include "spmspv_local.h"
 #include "graph500/generator/graph_generator.h"
 #include "graph500/generator/utils.h"
 

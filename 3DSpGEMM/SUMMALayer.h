@@ -14,7 +14,6 @@
 
 #include "CombBLAS/CombBLAS.h"
 #include "Glue.h"
-#include "CombBLAS/mtSpGEMM.h"
 #include "CCGrid.h"
 
 namespace combblas {

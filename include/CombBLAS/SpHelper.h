@@ -41,7 +41,7 @@
 #include "promote.h"
 #include "Isect.h"
 #include "HeapEntry.h"
-#include "SpImpl.h"
+#include "spmspv_local.h"
 #include "hash.hpp"
 
 namespace combblas {

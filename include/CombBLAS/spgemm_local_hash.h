@@ -1,7 +1,14 @@
-#ifndef _mtSpGEMM_h
-#define _mtSpGEMM_h
+#ifndef COMBBLAS_KERNELS_SPGEMM_LOCAL_HASH_H_H
+#define COMBBLAS_KERNELS_SPGEMM_LOCAL_HASH_H_H
 
-#include "CombBLAS.h"
+#include "SpMat.h"
+#include "SpHelper.h"
+#include "SpDCCols.h"
+#include "HeapEntry.h"
+#include <vector>
+#include <algorithm>
+#include <iostream>
+#include <tuple>
 
 namespace combblas {
 /*

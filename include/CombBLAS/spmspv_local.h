@@ -1,33 +1,188 @@
-/****************************************************************/
-/* Parallel Combinatorial BLAS Library (for Graph Computations) */
-/* version 1.6 -------------------------------------------------*/
-/* date: 6/15/2017 ---------------------------------------------*/
-/* authors: Ariful Azad, Aydin Buluc  --------------------------*/
-/****************************************************************/
+#ifndef COMBBLAS_KERNELS_SPMSPV_LOCAL_H_H
+#define COMBBLAS_KERNELS_SPMSPV_LOCAL_H_H
+
+#include "PreAllocatedSPA.h"
+#include "Deleter.h"
+#include "BitMap.h"
+#include "StackEntry.h"
+#include "HeapEntry.h"
+#include "SpHelper.h"
+#include "SpDefs.h"
+#include "Isect.h"
+#include "SpMat.h"
+#include "SpDCCols.h"
+#include "SpCCols.h"
+#include "csc.h"
+#include "SpTuples.h"
+#include "FullyDist.h"
+#include <vector>
+#include <algorithm>
+#include <iostream>
+#include <cstdint>
+
+namespace combblas {
+
+
+template <class IT, class NT>
+class Dcsc;
+
+template <class IT, class NT>
+class Csc;
+
+template <class SR, class IT, class NUM, class IVT, class OVT>
+struct SpImpl;
+
+//! Overload #1: DCSC
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV(const Dcsc<IT,NUM> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+			 std::vector<int32_t> & indy, std::vector< OVT > & numy, PreAllocatedSPA<OVT> & SPA)
+{
+	// ignoring SPA for now. However, a branching similar to the CSC case can be implemented
+    SpImpl<SR,IT,NUM,IVT,OVT>::SpMXSpV(Adcsc, mA, indx, numx, veclen, indy, numy);	// don't touch this
+};
+
+
+//! Overload #2: DCSC
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV(const Dcsc<IT,NUM> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+			 int32_t * indy, OVT * numy, int * cnts, int * dspls, int p_c)
+{
+	SpImpl<SR,IT,NUM,IVT,OVT>::SpMXSpV(Adcsc, mA, indx, numx, veclen, indy, numy, cnts, dspls,p_c);	// don't touch this
+};
+
+
+//! Overload #3: DCSC
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV_ForThreading(const Dcsc<IT,NUM> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                          std::vector<int32_t> & indy, std::vector< OVT > & numy, int32_t offset)
+{
+    SpImpl<SR,IT,NUM,IVT,OVT>::SpMXSpV_ForThreading(Adcsc, mA, indx, numx, veclen, indy, numy, offset);	// don't touch this
+};
+
+//! Overload #4: DCSC w/ preallocated SPA
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV_ForThreading(const Dcsc<IT,NUM> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                          std::vector<int32_t> & indy, std::vector< OVT > & numy, int32_t offset, std::vector<OVT> & localy, BitMap & isthere, std::vector<uint32_t> & nzinds)
+{
+    SpImpl<SR,IT,NUM,IVT,OVT>::SpMXSpV_ForThreading(Adcsc, mA, indx, numx, veclen, indy, numy, offset, localy, isthere, nzinds);
+};
+
+
+
+
+
+
+
+
+
 /*
- Copyright (c) 2010-2017, The Regents of the University of California
- 
- Permission is hereby granted, free of charge, to any person obtaining a copy
- of this software and associated documentation files (the "Software"), to deal
- in the Software without restriction, including without limitation the rights
- to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- copies of the Software, and to permit persons to whom the Software is
- furnished to do so, subject to the following conditions:
- 
- The above copyright notice and this permission notice shall be included in
- all copies or substantial portions of the Software.
- 
- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
- THE SOFTWARE.
+ The following two functions are base CSC implementation. All overloaded function calls will be routed to these functions.
  */
+// all CSC will fall to this
+template <typename SR, typename IT, typename NUM, typename IVT, typename OVT>
+void SpMXSpV_HeapSort(const Csc<IT,NUM> & Acsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen, std::vector<int32_t> & indy, std::vector<OVT> & numy, int32_t offset);
+
+// all PreAllocatedSPA will fall to this
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV_Bucket(const Csc<IT,NUM> & Acsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,std::vector<int32_t> & indy, std::vector< OVT > & numy, PreAllocatedSPA<OVT> & SPA);
 
 
-#include "SpImpl.h"
+
+//! Overload #1: CSC
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV(const Csc<IT,NUM> & Acsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+             int32_t * indy, OVT * numy, int * cnts, int * dspls, int p_c)
+{
+        std::cout << "Optbuf enabled version is not yet supported with CSC matrices" << std::endl;
+};
+
+
+//! Overload #2: CSC
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV(const Csc<IT,NUM> & Acsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+             std::vector<int32_t> & indy, std::vector< OVT > & numy, PreAllocatedSPA<OVT> & SPA)
+{
+    if(SPA.initialized)
+        SpMXSpV_Bucket<SR>(Acsc, mA, indx, numx, veclen, indy, numy, SPA);
+    else
+        SpMXSpV_HeapSort<SR>(Acsc, mA, indx, numx, veclen, indy, numy, 0);
+
+};
+
+//! Overload #3: CSC
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV_ForThreading(const Csc<IT,NUM> & Acsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                          std::vector<int32_t> & indy, std::vector< OVT > & numy, int32_t offset)
+{
+    SpMXSpV_HeapSort<SR>(Acsc, mA, indx, numx, veclen, indy, numy, offset);
+};
+
+//! Overload #4: CSC w/ preallocated SPA
+template <class SR, class IT, class NUM, class IVT, class OVT>
+void SpMXSpV_ForThreading(const Csc<IT,NUM> & Acsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                          std::vector<int32_t> & indy, std::vector< OVT > & numy, int32_t offset, std::vector<OVT> & localy, BitMap & isthere, std::vector<uint32_t> & nzinds)
+{
+
+    SpMXSpV_HeapSort<SR>(Acsc, mA, indx, numx, veclen, indy, numy, offset);
+    // We can eventually call SpMXSpV_HeapMerge or SpMXSpV_SPA (not implemented for CSC yet)
+};
+
+
+
+
+
+/**
+ * IT: The sparse matrix index type. Sparse vector index type is fixed to be int32_t
+ * It is the caller function's (inside ParFriends/Friends) job to convert any different types
+ * and ensure correctness. Rationale is efficiency, and the fact that we know for sure
+ * that 32-bit LOCAL indices are sufficient for all reasonable concurrencies and data sizes (as of 2011)
+ * \todo: As of 2015, this might not be true!!! (ABAB)
+ **/
+template <class SR, class IT, class NUM, class IVT, class OVT>
+struct SpImpl
+{
+    static void SpMXSpV(const Dcsc<IT,NUM> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                        std::vector<int32_t> & indy, std::vector< OVT > & numy);	// specialize this
+
+    static void SpMXSpV(const Dcsc<IT,NUM> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                        int32_t * indy, OVT * numy, int * cnts, int * dspls, int p_c)
+    {
+        std::cout << "Optbuf enabled version is not yet supported with general (non-boolean) matrices" << std::endl;
+    };
+
+
+    static void SpMXSpV_ForThreading(const Dcsc<IT,NUM> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                                     std::vector<int32_t> & indy, std::vector<OVT> & numy, int32_t offset)
+    {
+        std::cout << "Threaded version is not yet supported with general (non-boolean) matrices" << std::endl;
+    };
+	static void SpMXSpV_ForThreading(const Dcsc<IT,NUM> & Acsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+									 std::vector<int32_t> & indy, std::vector<OVT> & numy, int32_t offset, std::vector<OVT> & localy, BitMap & isthere, std::vector<uint32_t> & nzinds)
+	{
+		std::cout << "Threaded version is not yet supported with general (non-boolean) matrices" << std::endl;
+	};
+};
+
+
+
+
+template <class SR, class IT, class IVT, class OVT>
+struct SpImpl<SR,IT,bool, IVT, OVT>	// specialization
+{
+    static void SpMXSpV(const Dcsc<IT,bool> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                        std::vector<int32_t> & indy, std::vector< OVT > & numy);
+
+    static void SpMXSpV(const Dcsc<IT,bool> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                        int32_t * indy, OVT * numy, int * cnts, int * dspls, int p_c);
+
+    //! Dcsc and vector index types do not need to match
+    static void SpMXSpV_ForThreading(const Dcsc<IT,bool> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                                     std::vector<int32_t> & indy, std::vector<OVT> & numy, int32_t offset);
+    //! Dcsc and vector index types do not need to match
+    static void SpMXSpV_ForThreading(const Dcsc<IT,bool> & Adcsc, int32_t mA, const int32_t * indx, const IVT * numx, int32_t veclen,
+                                     std::vector<int32_t> & indy, std::vector<OVT> & numy, int32_t offset, std::vector<OVT> & localy, BitMap & isthere, std::vector<uint32_t> & nzinds);
+};
+
 #include "SpParHelper.h"
 #include "PBBS/radixSort.h"
 #include "Tommy/tommyhashdyn.h"
@@ -698,4 +853,293 @@ void SpMXSpV_Bucket(const Csc<IT,NT> & Acsc, int32_t mA, const int32_t * indx, c
     
 }
 
+template <typename SR, typename IU, typename NUM, typename DER, typename IVT, typename OVT>
+int generic_gespmv_threaded (const SpMat<IU,NUM,DER> & A, const int32_t * indx, const IVT * numx, int32_t nnzx,
+		int32_t * & sendindbuf, OVT * & sendnumbuf, int * & sdispls, int p_c, PreAllocatedSPA<OVT> & SPA)
+{
+	// FACTS: Split boundaries (for multithreaded execution) are independent of recipient boundaries
+	// Two splits might create output to the same recipient (needs to be merged)
+	// However, each split's output is distinct (no duplicate elimination is needed after merge) 
+
+	sdispls = new int[p_c]();	// initialize to zero (as all indy might be empty)
+	if(A.getnnz() > 0 && nnzx > 0)
+	{
+		int splits = A.getnsplit();
+		if(splits > 0)
+		{
+			int32_t nlocrows = static_cast<int32_t>(A.getnrow());
+			int32_t perpiece = nlocrows / splits;
+			std::vector< std::vector< int32_t > > indy(splits);
+			std::vector< std::vector< OVT > > numy(splits);
+
+			// Parallelize with OpenMP
+			#ifdef _OPENMP
+			#pragma omp parallel for // num_threads(6)
+			#endif
+			for(int i=0; i<splits; ++i)
+			{
+                if(SPA.initialized)
+                {
+                    if(i != splits-1)
+                         SpMXSpV_ForThreading<SR>(*(A.GetInternal(i)), perpiece, indx, numx, nnzx, indy[i], numy[i], i*perpiece, SPA.V_localy[i], SPA.V_isthere[i], SPA.V_inds[i]);
+                    else
+                        SpMXSpV_ForThreading<SR>(*(A.GetInternal(i)), nlocrows - perpiece*i, indx, numx, nnzx, indy[i], numy[i], i*perpiece, SPA.V_localy[i], SPA.V_isthere[i], SPA.V_inds[i]);
+                }
+                else
+                {
+                    if(i != splits-1)
+                        SpMXSpV_ForThreading<SR>(*(A.GetInternal(i)), perpiece, indx, numx, nnzx, indy[i], numy[i], i*perpiece);
+                    else
+                        SpMXSpV_ForThreading<SR>(*(A.GetInternal(i)), nlocrows - perpiece*i, indx, numx, nnzx, indy[i], numy[i], i*perpiece);
+                }
+			}
+
+			std::vector<int> accum(splits+1, 0);
+			for(int i=0; i<splits; ++i)
+				accum[i+1] = accum[i] + indy[i].size();
+
+			sendindbuf = new int32_t[accum[splits]];
+			sendnumbuf = new OVT[accum[splits]];
+			int32_t perproc = nlocrows / p_c;	
+			int32_t last_rec = p_c-1;
+			
+			// keep recipients of last entries in each split (-1 for an empty split)
+			// so that we can delete indy[] and numy[] contents as soon as they are processed		
+			std::vector<int32_t> end_recs(splits);
+			for(int i=0; i<splits; ++i)
+			{
+				if(indy[i].empty())
+					end_recs[i] = -1;
+				else
+					end_recs[i] = std::min(indy[i].back() / perproc, last_rec);
+			}
+			#ifdef _OPENMP
+			#pragma omp parallel for // num_threads(6)
+			#endif	
+			for(int i=0; i<splits; ++i)
+			{
+				if(!indy[i].empty())	// guarantee that .begin() and .end() are not null
+				{
+					// FACT: Data is sorted, so if the recipient of begin is the same as the owner of end, 
+					// then the whole data is sent to the same processor
+					int32_t beg_rec = std::min( indy[i].front() / perproc, last_rec); 			
+
+					// We have to test the previous "split", to see if we are marking a "recipient head" 
+					// set displacement markers for the completed (previous) buffers only
+					if(i != 0)
+					{
+						int k = i-1;
+						while (k >= 0 && end_recs[k] == -1) k--;	// loop backwards until seeing an non-empty split
+						if(k >= 0)	// we found a non-empty split
+						{
+							std::fill(sdispls+end_recs[k]+1, sdispls+beg_rec+1, accum[i]);	// last entry to be set is sdispls[beg_rec]
+						}
+						// else fill sdispls[1...beg_rec] with zero (already done)
+					}
+					// else set sdispls[0] to zero (already done)
+					if(beg_rec == end_recs[i])	// fast case
+					{
+						const int32_t offset = perproc * beg_rec;
+						std::transform(indy[i].begin(), indy[i].end(), indy[i].begin(),
+							[offset](int32_t val) { return val - offset; });
+						std::copy(indy[i].begin(), indy[i].end(), sendindbuf+accum[i]);
+						std::copy(numy[i].begin(), numy[i].end(), sendnumbuf+accum[i]);
+					}
+					else	// slow case
+					{
+						// FACT: No matter how many splits or threads, there will be only one "recipient head"
+						// Therefore there are no race conditions for marking send displacements (sdispls)
+						int end = indy[i].size();
+						for(int cur=0; cur< end; ++cur)	
+						{
+							int32_t cur_rec = std::min( indy[i][cur] / perproc, last_rec); 			
+							while(beg_rec != cur_rec)	
+							{
+								sdispls[++beg_rec] = accum[i] + cur;	// first entry to be set is sdispls[beg_rec+1]
+							}
+							sendindbuf[ accum[i] + cur ] = indy[i][cur] - perproc*beg_rec;	// convert to receiver's local index
+							sendnumbuf[ accum[i] + cur ] = numy[i][cur];
+						}
+					}
+					std::vector<int32_t>().swap(indy[i]);
+					std::vector<OVT>().swap(numy[i]);
+					bool lastnonzero = true;	// am I the last nonzero split?
+					for(int k=i+1; k < splits; ++k)
+					{
+						if(end_recs[k] != -1)
+							lastnonzero = false;
+					} 
+					if(lastnonzero)
+						std::fill(sdispls+end_recs[i]+1, sdispls+p_c, accum[i+1]);
+				}	// end_if(!indy[i].empty)
+			}	// end parallel for	
+			return accum[splits];
+		}
+		else
+		{
+			std::cout << "Something is wrong, splits should be nonzero for multithreaded execution" << std::endl;
+			return 0;
+		}
+	}
+	else
+	{
+		sendindbuf = NULL;
+		sendnumbuf = NULL;
+		return 0;
+	}
 }
+template <typename SR, typename IU, typename NUM, typename DER, typename IVT, typename OVT>
+void generic_gespmv_threaded_setbuffers (const SpMat<IU,NUM,DER> & A, const int32_t * indx, const IVT * numx, int32_t nnzx,
+				 int32_t * sendindbuf, OVT * sendnumbuf, int * cnts, int * dspls, int p_c)
+{
+	if(A.getnnz() > 0 && nnzx > 0)
+	{
+		int splits = A.getnsplit();
+		if(splits > 0)
+		{
+			std::vector< std::vector<int32_t> > indy(splits);
+			std::vector< std::vector< OVT > > numy(splits);
+			int32_t nlocrows = static_cast<int32_t>(A.getnrow());
+			int32_t perpiece = nlocrows / splits;
+			
+			#ifdef _OPENMP
+			#pragma omp parallel for 
+			#endif
+			for(int i=0; i<splits; ++i)
+			{
+				if(i != splits-1)
+					SpMXSpV_ForThreading<SR>(*(A.GetInternal(i)), perpiece, indx, numx, nnzx, indy[i], numy[i], i*perpiece);
+				else
+					SpMXSpV_ForThreading<SR>(*(A.GetInternal(i)), nlocrows - perpiece*i, indx, numx, nnzx, indy[i], numy[i], i*perpiece);
+			}
+			
+			int32_t perproc = nlocrows / p_c;	
+			int32_t last_rec = p_c-1;
+			
+			// keep recipients of last entries in each split (-1 for an empty split)
+			// so that we can delete indy[] and numy[] contents as soon as they are processed		
+			std::vector<int32_t> end_recs(splits);
+			for(int i=0; i<splits; ++i)
+			{
+				if(indy[i].empty())
+					end_recs[i] = -1;
+				else
+					end_recs[i] = std::min(indy[i].back() / perproc, last_rec);
+			}
+			
+			int ** loc_rec_cnts = new int *[splits];	
+			#ifdef _OPENMP	
+			#pragma omp parallel for
+			#endif	
+			for(int i=0; i<splits; ++i)
+			{
+				loc_rec_cnts[i]  = new int[p_c](); // thread-local recipient data
+				if(!indy[i].empty())	// guarantee that .begin() and .end() are not null
+				{
+					int32_t cur_rec = std::min( indy[i].front() / perproc, last_rec);
+					int32_t lastdata = (cur_rec+1) * perproc;  // one past last entry that goes to this current recipient
+					for(typename std::vector<int32_t>::iterator it = indy[i].begin(); it != indy[i].end(); ++it)
+					{
+
+						if( ( (*it) >= lastdata ) && cur_rec != last_rec )
+						{
+							cur_rec = std::min( (*it) / perproc, last_rec);
+							lastdata = (cur_rec+1) * perproc;
+						}
+						++loc_rec_cnts[i][cur_rec];
+					}
+				}
+			}
+			#ifdef _OPENMP	
+			#pragma omp parallel for 
+			#endif
+			for(int i=0; i<splits; ++i)
+			{
+				if(!indy[i].empty())	// guarantee that .begin() and .end() are not null
+				{
+					// FACT: Data is sorted, so if the recipient of begin is the same as the owner of end, 
+					// then the whole data is sent to the same processor
+					int32_t beg_rec = std::min( indy[i].front() / perproc, last_rec); 
+					int32_t alreadysent = 0;	// already sent per recipient 
+					for(int before = i-1; before >= 0; before--)
+						 alreadysent += loc_rec_cnts[before][beg_rec];
+						
+					if(beg_rec == end_recs[i])	// fast case
+					{
+						const int32_t offset = perproc * beg_rec;
+						std::transform(indy[i].begin(), indy[i].end(), indy[i].begin(),
+							[offset](int32_t val) { return val - offset; });
+			            std::copy(indy[i].begin(), indy[i].end(), sendindbuf + dspls[beg_rec] + alreadysent);
+			            std::copy(numy[i].begin(), numy[i].end(), sendnumbuf + dspls[beg_rec] + alreadysent);
+					}
+					else	// slow case
+					{
+						int32_t cur_rec = beg_rec;
+						int32_t lastdata = (cur_rec+1) * perproc;  // one past last entry that goes to this current recipient
+						for(typename std::vector<int32_t>::iterator it = indy[i].begin(); it != indy[i].end(); ++it)
+						{
+							if( ( (*it) >= lastdata ) && cur_rec != last_rec )
+							{
+								cur_rec = std::min( (*it) / perproc, last_rec);
+								lastdata = (cur_rec+1) * perproc;
+
+								// if this split switches to a new recipient after sending some data
+								// then it's sure that no data has been sent to that recipient yet
+						 		alreadysent = 0;
+							}
+							sendindbuf[ dspls[cur_rec] + alreadysent ] = (*it) - perproc*cur_rec;	// convert to receiver's local index
+							sendnumbuf[ dspls[cur_rec] + (alreadysent++) ] = *(numy[i].begin() + (it-indy[i].begin()));
+						}
+					}
+				}
+			}
+			// Deallocated rec counts serially once all threads complete
+			for(int i=0; i< splits; ++i)	
+			{
+				for(int j=0; j< p_c; ++j)
+					cnts[j] += loc_rec_cnts[i][j];
+				delete [] loc_rec_cnts[i];
+			}
+			delete [] loc_rec_cnts;
+		}
+		else
+		{
+			std::cout << "Something is wrong, splits should be nonzero for multithreaded execution" << std::endl;
+		}
+	}
+}
+template <typename SR, typename MIND, typename VIND, typename DER, typename NUM, typename IVT, typename OVT>
+void generic_gespmv (const SpMat<MIND,NUM,DER> & A, const VIND * indx, const IVT * numx, VIND nnzx, std::vector<VIND> & indy, std::vector<OVT>  & numy, PreAllocatedSPA<OVT> & SPA)
+{
+	if(A.getnnz() > 0 && nnzx > 0)
+	{
+		if(A.getnsplit() > 0)
+		{
+			std::cout << "Call dcsc_gespmv_threaded instead" << std::endl;
+		}
+		else
+		{
+			SpMXSpV<SR>(*(A.GetInternal()), (VIND) A.getnrow(), indx, numx, nnzx, indy, numy, SPA);
+		}
+	}
+}
+template <typename SR, typename IU, typename DER, typename NUM, typename IVT, typename OVT>
+void generic_gespmv (const SpMat<IU,NUM,DER> & A, const int32_t * indx, const IVT * numx, int32_t nnzx,
+		int32_t * indy, OVT * numy, int * cnts, int * dspls, int p_c, bool indexisvalue)
+{
+	if(A.getnnz() > 0 && nnzx > 0)
+	{
+		if(A.getnsplit() > 0)
+		{
+			SpParHelper::Print("Call dcsc_gespmv_threaded instead\n");
+		}
+		else
+		{
+            SpMXSpV<SR>(*(A.GetInternal()), (int32_t) A.getnrow(), indx, numx, nnzx, indy, numy, cnts, dspls, p_c);
+		}
+	}
+}
+
+} // namespace combblas
+
+#endif
