@@ -5,8 +5,6 @@
 #include <vector>
 #include <cassert>
 
-namespace combblas {
-
 namespace combblas
 {
 
@@ -134,7 +132,6 @@ public:
 };
 
 	
-}
 
 } // namespace combblas
 

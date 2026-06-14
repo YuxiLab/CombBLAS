@@ -118,6 +118,21 @@ class EWiseExtToPlainAdapter
 
 #include "SpDefs.h"
 #include "BitMap.h"
+// local kernels
+#include "spmv_local.h"
+#include "spmspv_local.h"
+#include "spgemm_local_tuples.h"
+#include "spgemm_local_hash.h"
+// spgemm_local_threaded.h omitted - include directly when needed (LocalSpGEMM collision)
+// distributed kernels
+#include "spmv_dist.h"
+#include "spmspv_dist.h"
+#include "spmspv_bfs.h"
+#include "spgemm_dist_summa.h"
+#include "spgemm_dist_summa3d.h"
+#include "spgemm_dist_rma.h"
+#include "spgemm_dist_block.h"
+#include "DistEdgeList.h"
 #include "SpTuples.h"
 #include "SpDCCols.h"
 #include "SpCCols.h"
@@ -127,20 +142,6 @@ class EWiseExtToPlainAdapter
 #include "FullyDistSpVec.h"
 #include "VecIterator.h"
 #include "PreAllocatedSPA.h"
-// local kernels
-#include "spmv_local.h"
-#include "spmspv_local.h"
-#include "spgemm_local_tuples.h"
-#include "spgemm_local_hash.h"
-#include "spgemm_local_threaded.h"
-// distributed kernels
-#include "spmv_dist.h"
-#include "spmspv_dist.h"
-#include "spmspv_bfs.h"
-#include "spgemm_dist_summa.h"
-#include "spgemm_dist_summa3d.h"
-#include "spgemm_dist_rma.h"
-#include "spgemm_dist_block.h"
 #include "DistEdgeList.h"
 #include "Semirings.h"
 #include "Operations.h"

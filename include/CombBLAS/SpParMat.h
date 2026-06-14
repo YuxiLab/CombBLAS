@@ -53,6 +53,8 @@
 #include "Operations.h"
 #include "DistEdgeList.h"
 #include "CombBLAS.h"
+#include "OptBuf.h"
+#include "spgemm_dist_summa.h"
 
 namespace combblas {
 

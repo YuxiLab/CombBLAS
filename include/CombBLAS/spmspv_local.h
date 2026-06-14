@@ -19,6 +19,9 @@
 #include <algorithm>
 #include <iostream>
 #include <cstdint>
+#include "SpParHelper.h"
+#include "PBBS/radixSort.h"
+#include "Tommy/tommyhashdyn.h"
 
 namespace combblas {
 
@@ -183,11 +186,7 @@ struct SpImpl<SR,IT,bool, IVT, OVT>	// specialization
                                      std::vector<int32_t> & indy, std::vector<OVT> & numy, int32_t offset, std::vector<OVT> & localy, BitMap & isthere, std::vector<uint32_t> & nzinds);
 };
 
-#include "SpParHelper.h"
-#include "PBBS/radixSort.h"
-#include "Tommy/tommyhashdyn.h"
 
-namespace combblas {
 
 /**
  * Base template version [full use of the semiring add() and multiply()]

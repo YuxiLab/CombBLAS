@@ -32,6 +32,7 @@
 #include <functional>
 #include <iostream>
 #include "Friends.h"
+#include "spgemm_local_tuples.h"
 #include "SpHelper.h"
 
 

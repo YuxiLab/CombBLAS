@@ -30,6 +30,7 @@
 #include <cstdlib>
 #include "SpMat.h"
 #include "Friends.h"
+#include "spgemm_local_tuples.h"
 
 namespace combblas {
 

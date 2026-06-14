@@ -35,15 +35,20 @@
 #include <mpi.h>
 #include <vector>
 
-#include "CombBLAS.h"
+// Only include what DenseParMat directly needs (not the full CombBLAS umbrella)
+#include "SpHelper.h"
+#include "MPIType.h"
+#include "CommGrid.h"
 #include "Operations.h"
 #include "MPIOp.h"
-#include "FullyDistVec.h"
 
 namespace combblas {
 
 template <class IU, class NU, class DER>
 class SpParMat;
+
+template <class IT, class NT>
+class FullyDistVec;
 
 template <class IT, class NT>
 class DenseParMat

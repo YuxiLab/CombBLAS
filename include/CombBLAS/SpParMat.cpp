@@ -30,6 +30,9 @@
 
 #include "SpParMat.h"
 #include "ParFriends.h"
+#include "spgemm_dist_summa.h"
+#include "spgemm_local_tuples.h"
+#include "spmspv_dist.h"
 #include "Operations.h"
 #include "FileHeader.h"
 extern "C" {

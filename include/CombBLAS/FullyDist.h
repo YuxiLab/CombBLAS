@@ -33,6 +33,7 @@
 #include <iostream>
 #include <algorithm>
 #include "myenableif.h"
+#include "SpParHelper.h"
 
 namespace combblas {
 

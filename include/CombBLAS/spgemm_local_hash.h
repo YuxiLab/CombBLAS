@@ -8,6 +8,7 @@
 #include <vector>
 #include <algorithm>
 #include <iostream>
+#include <random>
 #include <tuple>
 
 namespace combblas {
