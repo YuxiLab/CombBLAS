@@ -29,7 +29,7 @@
 
 #include <iostream>
 #include <mpi.h>
-#include "CombBLAS/MPIType.h"
+#include "CombBLAS/mpi/MPIType.h"
 
 using namespace std;
 

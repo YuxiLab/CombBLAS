@@ -14,7 +14,7 @@
 #include <iostream>
 #include <string>
 #include "CombBLAS/CombBLAS.h"
-#include "CombBLAS/SpHelper.h"
+#include "CombBLAS/container/SpHelper.h"
 
 /**
  ** Connected components based on Shiloach-Vishkin algorithm

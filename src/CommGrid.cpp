@@ -27,8 +27,8 @@
  */
 
 #include <memory>
-#include "CombBLAS/CommGrid.h"
-#include "CombBLAS/SpDefs.h"
+#include "CombBLAS/mpi/CommGrid.h"
+#include "CombBLAS/container/SpDefs.h"
 
 using namespace std;
 

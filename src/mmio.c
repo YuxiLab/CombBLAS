@@ -12,7 +12,7 @@
 #include <stdlib.h>
 #include <ctype.h>
 
-#include "CombBLAS/mmio.h"
+#include "CombBLAS/container/mmio.h"
 
 int mm_is_valid(MM_typecode matcode)
 {

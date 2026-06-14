@@ -27,7 +27,7 @@
  */
 
 
-#include "CombBLAS/MemoryPool.h"
+#include "CombBLAS/container/MemoryPool.h"
 
 using namespace std;
 

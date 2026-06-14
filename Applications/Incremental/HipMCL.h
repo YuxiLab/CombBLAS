@@ -7,7 +7,7 @@
 #include <sstream>
 #include <cstdlib>
 #include "CombBLAS/CombBLAS.h"
-#include "CombBLAS/ParFriends.h"
+#include "CombBLAS/container/ParFriends.h"
 #include <math.h>
 using namespace std;
 using namespace combblas;

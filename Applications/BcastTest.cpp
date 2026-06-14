@@ -6,9 +6,9 @@
 #include <vector>
 #include <sstream>
 #include "CombBLAS/CombBLAS.h"
-#include "CombBLAS/CommGrid3D.h"
-#include "CombBLAS/SpParMat3D.h"
-#include "CombBLAS/ParFriends.h"
+#include "CombBLAS/mpi/CommGrid3D.h"
+#include "CombBLAS/container/SpParMat3D.h"
+#include "CombBLAS/container/ParFriends.h"
 
 using namespace std;
 using namespace combblas;

@@ -1,6 +1,6 @@
 #include <stdint.h>
 #include <cstring>
-#include "CombBLAS/hash.hpp"
+#include "CombBLAS/container/hash.hpp"
 
 namespace combblas {
 

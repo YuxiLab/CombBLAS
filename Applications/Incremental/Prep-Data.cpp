@@ -7,8 +7,8 @@
 #include <sstream>
 #include <cstdlib>
 #include "CombBLAS/CombBLAS.h"
-#include "CombBLAS/CommGrid3D.h"
-#include "CombBLAS/ParFriends.h"
+#include "CombBLAS/mpi/CommGrid3D.h"
+#include "CombBLAS/container/ParFriends.h"
 #include "../CC.h"
 #include "../WriteMCLClusters.h"
 #include "IncClust.h"
