@@ -18,7 +18,7 @@ add_library(CombBLAS src/CommGrid.cpp src/mmio.c src/MPIType.cpp src/MPIOp.cpp s
 # set include directories
 target_include_directories(CombBLAS PUBLIC
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
-        $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/psort-1.0/include>
+        $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/third_party/psort-1.0/include>
         $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
         PRIVATE include/CombBLAS
 )
@@ -40,10 +40,10 @@ if(USE_OPENMP)
 endif()
 endif()
 
-add_subdirectory(usort)
+add_subdirectory(third_party/usort)
 target_link_libraries(CombBLAS PUBLIC Usortlib)
 
-add_subdirectory(graph500-1.2/generator)
+add_subdirectory(third_party/graph500-1.2/generator)
 target_link_libraries(CombBLAS PUBLIC GraphGenlib)
 
 # Set up exported configuration
@@ -62,7 +62,7 @@ set_target_properties(CombBLAS PROPERTIES VERSION ${CombBLAS_VERSION})
 
 # installation
 install(DIRECTORY include/ DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
-install(DIRECTORY psort-1.0/include/ DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+install(DIRECTORY third_party/psort-1.0/include/ DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
 install(TARGETS CombBLAS EXPORT CombBLASTargets)
 
 include(CMakePackageConfigHelpers)
