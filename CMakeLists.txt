@@ -21,6 +21,7 @@ target_include_directories(CombBLAS PUBLIC
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/third_party/psort-1.0/include>
         $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include/CombBLAS>
+        $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}/CombBLAS>
 )
 
 # MPI dependencies
