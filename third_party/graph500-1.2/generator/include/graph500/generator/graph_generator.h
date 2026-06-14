@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef GRAPH_GENERATOR_H
-#define GRAPH_GENERATOR_H
+#pragma once
 
 #include <stdlib.h>
 #include <stdint.h>
@@ -109,4 +108,3 @@ void generate_kronecker(
 }
 #endif
 
-#endif /* GRAPH_GENERATOR_H */

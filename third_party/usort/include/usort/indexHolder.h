@@ -8,8 +8,7 @@
   This is used for making the sort stable, when we have a large number of duplicates.
   */
 
-#ifndef __INDEX_HOLDER_H_
-#define __INDEX_HOLDER_H_
+#pragma once
 
 #include <iostream>
 
@@ -146,5 +145,4 @@ namespace par {
 }//end namespace par
 
 
-#endif
 

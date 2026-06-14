@@ -26,8 +26,7 @@
  THE SOFTWARE.
  */
 
-#ifndef _DELETER_H_
-#define _DELETER_H_
+#pragma once
 
 #include <iostream>
 
@@ -88,4 +87,3 @@ void DeleteAll(A arr1, B arr2, C arr3, D arr4, E arr5, F arr6)
 
 }
 
-#endif

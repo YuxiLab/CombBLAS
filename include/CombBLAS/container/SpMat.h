@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _SP_MAT_H
-#define _SP_MAT_H
+#pragma once
 
 #include <iostream>
 #include <vector>
@@ -177,5 +176,4 @@ protected:
 
 #include "container/SpMat.cpp"
 
-#endif
 

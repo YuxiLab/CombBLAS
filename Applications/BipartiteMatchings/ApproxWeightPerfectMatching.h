@@ -6,8 +6,7 @@
 //
 //
 
-#ifndef ApproxWeightPerfectMatching_h
-#define ApproxWeightPerfectMatching_h
+#pragma once
 
 #include "CombBLAS/CombBLAS.h"
 #include "BPMaximalMatching.h"
@@ -1240,4 +1239,3 @@ void TwoThirdApprox(SpParMat < IT, NT, DER > & A, FullyDistVec<IT, IT>& mateRow2
 
 }
 
-#endif /* ApproxWeightPerfectMatching_h */

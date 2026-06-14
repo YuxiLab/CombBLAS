@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _ISECT_H
-#define _ISECT_H
+#pragma once
 
 namespace combblas {
 
@@ -55,5 +54,4 @@ public:
 
 }
 
-#endif
 

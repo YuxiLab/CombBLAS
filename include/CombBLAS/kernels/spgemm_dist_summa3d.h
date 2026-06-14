@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPGEMM_DIST_SUMMA3D_H_H
-#define COMBBLAS_KERNELS_SPGEMM_DIST_SUMMA3D_H_H
+#pragma once
 
 #include "container/SpParMat3D.h"
 #include "container/SpParMat.h"
@@ -913,4 +912,3 @@ SpParMat3D<IU, NUO, UDERO> MemEfficientSpGEMM3D(SpParMat3D<IU, NU1, UDERA> & A, 
 
 } // namespace combblas
 
-#endif

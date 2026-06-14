@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef SPLITTABLE_MRG_H
-#define SPLITTABLE_MRG_H
+#pragma once
 
 #include <stdint.h>
 
@@ -79,4 +78,3 @@ void mrg_skip(mrg_state* state,
 }
 #endif
 
-#endif /* SPLITTABLE_MRG_H */

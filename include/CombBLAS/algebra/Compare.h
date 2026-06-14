@@ -26,8 +26,7 @@
  THE SOFTWARE.
  */
 
-#ifndef _COMPARE_H_
-#define _COMPARE_H_
+#pragma once
 
 #include <cmath>
 #include <type_traits>
@@ -162,4 +161,3 @@ struct ColLexiCompareWithID
 
 }        
 
-#endif

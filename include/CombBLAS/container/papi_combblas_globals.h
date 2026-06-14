@@ -1,5 +1,4 @@
-#ifndef PAPI_COMBBLAS_GLOBALS_
-#define PAPI_COMBBLAS_GLOBALS_
+#pragma once
 
 #include <papi.h>
 #include <string>
@@ -27,4 +26,3 @@ std::vector< std::vector< std::vector<long long> > > spmv_counters;
 
 
 
-#endif

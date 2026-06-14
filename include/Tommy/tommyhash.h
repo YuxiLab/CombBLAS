@@ -29,8 +29,7 @@
  * Hash functions for the use with ::tommy_hashtable, ::tommy_hashdyn and ::tommy_hashlin.
  */
 
-#ifndef __TOMMYHASH_H
-#define __TOMMYHASH_H
+#pragma once
 
 #include "tommytypes.h"
 
@@ -108,5 +107,4 @@ tommy_inline tommy_uint64_t tommy_inthash_u64(tommy_uint64_t key)
 	return key;
 }
 
-#endif
 

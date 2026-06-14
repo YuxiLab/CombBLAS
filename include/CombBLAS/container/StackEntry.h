@@ -1,5 +1,4 @@
-#ifndef _STACK_ENTRY_H
-#define _STACK_ENTRY_H
+#pragma once
 
 #include <utility>
 
@@ -15,4 +14,3 @@ public:
 
 }
 
-#endif

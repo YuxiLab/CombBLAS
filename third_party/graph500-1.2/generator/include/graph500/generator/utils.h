@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef UTILS_H
-#define UTILS_H
+#pragma once
 
 #include <stddef.h>
 #include <stdint.h>
@@ -101,4 +100,3 @@ static _inline int int64_t_cas(volatile int64_t* p, int64_t oldval, int64_t newv
 }
 #endif
 
-#endif /* UTILS_H */

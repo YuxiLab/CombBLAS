@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPGEMM_DIST_BLOCK_H_H
-#define COMBBLAS_KERNELS_SPGEMM_DIST_BLOCK_H_H
+#pragma once
 
 #include "CombBLAS.h"
 #include <vector>
@@ -135,4 +134,3 @@ public:
 
 } // namespace combblas
 
-#endif

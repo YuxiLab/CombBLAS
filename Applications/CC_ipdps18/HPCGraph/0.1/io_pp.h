@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _IO_PP_H_
-#define _IO_PP_H_
+#pragma once
 
 #include "dist_graph.h"
 #include "comms.h"
@@ -56,4 +55,3 @@ int exchange_out_edges(graph_gen_data_t *ggi, mpi_data_t* comm);
 
 int exchange_in_edges(graph_gen_data_t *ggi, mpi_data_t* comm);
 
-#endif

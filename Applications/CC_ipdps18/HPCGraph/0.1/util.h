@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _UTIL_H_
-#define _UTIL_H_
+#pragma once
 
 #include <stdint.h>
 
@@ -56,4 +55,3 @@ void quicksort_dec(uint64_t* arr1, uint64_t* arr2, int64_t left, int64_t right);
 
 uint64_t* str_to_array(char *input_list_str, uint64_t* num);
 
-#endif

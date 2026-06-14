@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _COMBBLAS_FILE_HEADER_
-#define _COMBBLAS_FILE_HEADER_
+#pragma once
 
 #include "CombBLAS.h"
 
@@ -105,5 +104,4 @@ inline HeaderInfo ParseHeader(const std::string & inputname, FILE * & f, int & s
 				  
 
 }
-#endif 
 

@@ -28,8 +28,7 @@
 
 
 
-#ifndef _MM_MUL_H
-#define _MM_MUL_H
+#pragma once
 
 namespace combblas {
 
@@ -55,5 +54,4 @@ inline MMmul< BT > operator* (const BT & smm1, const BT & smm2)
 
 }
 
-#endif
 	

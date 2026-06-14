@@ -7,6 +7,7 @@
 
 
 
+#pragma once
 #include <mpi.h>
 #include <stdint.h>
 #include <sys/time.h>

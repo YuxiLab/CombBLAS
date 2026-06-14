@@ -1,5 +1,4 @@
-#ifndef _SPLIT_MAT_DIST_H_
-#define _SPLIT_MAT_DIST_H_
+#pragma once
 
 #include <mpi.h>
 #include <sys/time.h>
@@ -214,4 +213,3 @@ void SplitMat(CCGrid & CMG, SpDCCols<IT, NT> * localmat, SpDCCols<IT,NT> & split
 
 }
 
-#endif

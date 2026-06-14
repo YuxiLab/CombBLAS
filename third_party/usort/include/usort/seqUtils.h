@@ -5,8 +5,7 @@
   @author Rahul S. Sampath, rahul.sampath@gmail.com
   */ 
 
-#ifndef __SEQ_UTILS_H_
-#define __SEQ_UTILS_H_
+#pragma once
 
 #include <vector>
 
@@ -102,5 +101,4 @@ namespace seq {
 
 #include "seqUtils.tcc"
 
-#endif
 

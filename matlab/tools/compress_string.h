@@ -1,5 +1,4 @@
-#ifndef _COMPRESS_STRING_H
-#define _COMPRESS_STRING_H
+#pragma once
 
 #include <string>
 #include <zlib.h>
@@ -90,4 +89,3 @@ string decompress_string(const string& str)
     return outstring;
 }
 
-#endif

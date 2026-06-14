@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _PRE_ALLOCATED_SPA_H
-#define _PRE_ALLOCATED_SPA_H
+#pragma once
 #include "container/BitMap.h"
 
 namespace combblas {
@@ -220,5 +219,4 @@ public:
 
 }
 
-#endif
 

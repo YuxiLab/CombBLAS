@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _CSC_H
-#define _CSC_H
+#pragma once
 
 #include <cstdlib>
 #include <vector>
@@ -78,4 +77,3 @@ public:
 
 #include "csc.cpp"	// Template member function definitions need to be known to the compiler
 
-#endif

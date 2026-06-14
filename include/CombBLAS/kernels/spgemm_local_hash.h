@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPGEMM_LOCAL_HASH_H_H
-#define COMBBLAS_KERNELS_SPGEMM_LOCAL_HASH_H_H
+#pragma once
 
 #include "container/SpMat.h"
 #include "container/SpHelper.h"
@@ -1447,4 +1446,3 @@ estimateNNZ_Hash (const SpCCols<IT, NT1>	&A,
 	
 }
 
-#endif

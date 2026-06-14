@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef MOD_ARITH_H
-#define MOD_ARITH_H
+#pragma once
 
 /* Various modular arithmetic operations for modulus 2^31-1 (0x7FFFFFFF).
  * These may need to be tweaked to get acceptable performance on some platforms
@@ -32,4 +31,3 @@
 #endif
 #endif
 
-#endif /* MOD_ARITH_H */

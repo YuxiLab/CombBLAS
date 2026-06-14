@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _FULLY_DIST_SP_VEC_H_
-#define _FULLY_DIST_SP_VEC_H_
+#pragma once
 
 #include <iostream>
 #include <vector>
@@ -402,4 +401,3 @@ private:
 
 #include "container/FullyDistSpVec.cpp"
 
-#endif

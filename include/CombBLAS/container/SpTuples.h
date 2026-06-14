@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _SP_TUPLES_H
-#define _SP_TUPLES_H
+#pragma once
 
 #include <iostream>
 #include <fstream>
@@ -426,4 +425,3 @@ template <> struct promote_trait< SpTuples<int64_t,float> , SpTuples<int64_t,boo
 
 #include "container/SpTuples.cpp"
 
-#endif

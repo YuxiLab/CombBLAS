@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _MPI_TYPE_H
-#define _MPI_TYPE_H
+#pragma once
 
 #include <iostream>
 #include <typeinfo>
@@ -136,4 +135,3 @@ template<> MPI_Datatype MPIType< bool >( void );
 
 }
 
-#endif

@@ -1,5 +1,4 @@
-#ifndef BP_MAXIMUM_MATCHING_H
-#define BP_MAXIMUM_MATCHING_H
+#pragma once
 
 #include "CombBLAS/CombBLAS.h"
 #include <mpi.h>
@@ -484,5 +483,4 @@ void maximumMatching(SpParMat < IT, NT, DER > & A, FullyDistVec<IT, IT>& mateRow
 
 }
 
-#endif
 

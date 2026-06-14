@@ -29,8 +29,7 @@
  * Generic types.
  */
 
-#ifndef __TOMMYTYPES_H
-#define __TOMMYTYPES_H
+#pragma once
 
 /******************************************************************************/
 /* types */
@@ -406,5 +405,4 @@ tommy_inline tommy_uint32_t tommy_roundup_pow2_u32(tommy_uint32_t value)
 
 	return value;
 }
-#endif
 

@@ -134,8 +134,7 @@
  * See the \ref multiindex example for more detail.
  */
 
-#ifndef __TOMMYHASHDYN_H
-#define __TOMMYHASHDYN_H
+#pragma once
 
 #include "tommyhash.h"
 
@@ -291,5 +290,4 @@ tommy_inline tommy_count_t tommy_hashdyn_count(tommy_hashdyn* hashdyn)
  */
 tommy_size_t tommy_hashdyn_memory_usage(tommy_hashdyn* hashdyn);
 
-#endif
 

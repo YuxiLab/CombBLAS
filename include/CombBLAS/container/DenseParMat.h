@@ -26,8 +26,7 @@
  THE SOFTWARE.
  */
 
-#ifndef _DENSE_PAR_MAT_H_
-#define _DENSE_PAR_MAT_H_
+#pragma once
 
 #include <iostream>
 #include <fstream>
@@ -129,5 +128,4 @@ private:
 
 #include "container/DenseParMat.cpp"
 
-#endif
 

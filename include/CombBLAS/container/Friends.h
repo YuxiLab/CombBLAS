@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _FRIENDS_H_
-#define _FRIENDS_H_
+#pragma once
 
 #include <iostream>
 #include "SpMat.h"	// Best to include the base class first
@@ -148,4 +147,3 @@ class Dcsc;
 
 }
 
-#endif

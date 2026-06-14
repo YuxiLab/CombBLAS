@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _PROMOTE_H_
-#define _PROMOTE_H_
+#pragma once
 
 #include "algebra/myenableif.h"
 
@@ -92,4 +91,3 @@ DECLARE_PROMOTE(unsigned long long, unsigned long long, unsigned long long);
 
 }
 
-#endif

@@ -1,5 +1,4 @@
-#ifndef _READ_MAT_DIST_H_
-#define _READ_MAT_DIST_H_
+#pragma once
 
 #include <mpi.h>
 #include <sys/time.h> 
@@ -136,4 +135,3 @@ void Reader(string filename, CCGrid & CMG, SpDCCols<IT,NT> & splitmat, bool tran
 
 }
 
-#endif

@@ -20,8 +20,7 @@
 // OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 // WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-#ifndef _S_RADIX_INCLUDED
-#define _S_RADIX_INCLUDED
+#pragma once
 
 #include <iostream>
 #include <algorithm>
@@ -119,4 +118,3 @@ void integerSort(std::pair<uint32_t,T> *A, int n) {
   intSort::iSort(A, n, maxV,  utils::firstF<uint32_t,T>());
 }
 
-#endif // _S_RADIX_INCLUDED

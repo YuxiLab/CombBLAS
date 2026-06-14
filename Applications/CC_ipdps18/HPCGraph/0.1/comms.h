@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _COMMS_H_
-#define _COMMS_H_
+#pragma once
 
 #include <mpi.h>
 #include <omp.h>
@@ -847,4 +846,3 @@ inline void empty_vid_data_flt(thread_comm_t* tc, mpi_data_t* comm)
 
 
 
-#endif

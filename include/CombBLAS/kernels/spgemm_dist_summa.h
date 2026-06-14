@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPGEMM_DIST_SUMMA_H_H
-#define COMBBLAS_KERNELS_SPGEMM_DIST_SUMMA_H_H
+#pragma once
 
 #include "container/SpParMat.h"
 #include "container/SpParMat3D.h"
@@ -1056,4 +1055,3 @@ int64_t EstPerProcessNnzSUMMA(SpParMat<IU,NU1,UDERA> & A, SpParMat<IU,NU2,UDERB>
 
 } // namespace combblas
 
-#endif

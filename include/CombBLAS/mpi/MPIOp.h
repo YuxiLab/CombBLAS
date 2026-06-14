@@ -1,5 +1,4 @@
-#ifndef _MPI_OP_H
-#define _MPI_OP_H
+#pragma once
 
 #include <iostream>
 #include <typeinfo>
@@ -110,4 +109,3 @@ template<typename T> struct MPIOp< bitwise_xor<T>,T,typename std::enable_if<std:
 
 }
 
-#endif

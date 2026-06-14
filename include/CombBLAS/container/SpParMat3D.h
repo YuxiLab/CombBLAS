@@ -1,5 +1,4 @@
-#ifndef _SP_PAR_MAT_3D_H_
-#define _SP_PAR_MAT_3D_H_
+#pragma once
 
 #include <iostream>
 #include <fstream>
@@ -96,5 +95,4 @@ namespace combblas
 
 #include "container/SpParMat3D.cpp"
 
-#endif
 

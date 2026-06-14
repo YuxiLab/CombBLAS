@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef PERMUTATION_GEN_H
-#define PERMUTATION_GEN_H
+#pragma once
 
 #include <stdint.h>
 #include "splittable_mrg.h"
@@ -29,4 +28,3 @@ void rand_sort_mpi(MPI_Comm comm, mrg_state* st, int64_t n,
                    rand_sort_mpi(), must be free()d by user */);
 #endif
 
-#endif /* PERMUTATION_GEN_H */

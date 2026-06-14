@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _SP_PAR_MAT_H_
-#define _SP_PAR_MAT_H_
+#pragma once
 
 #include <iostream>
 #include <fstream>
@@ -478,4 +477,3 @@ SpParMat<IU,typename promote_trait<NU1,NU2>::T_promote,typename promote_trait<UD
 
 #include "container/SpParMat.cpp"
 
-#endif

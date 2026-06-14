@@ -1,5 +1,4 @@
-#ifndef _OMP_UTILS_H_
-#define _OMP_UTILS_H_
+#pragma once
 
 namespace omp_par {
 
@@ -25,5 +24,4 @@ namespace omp_par {
 
 #include "ompUtils.tcc"
 
-#endif
 

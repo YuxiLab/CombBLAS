@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _OPT_BUF_H
-#define _OPT_BUF_H
+#pragma once
 #include "container/BitMap.h"
 
 namespace combblas {
@@ -127,5 +126,4 @@ public:
 
 }
 
-#endif
 

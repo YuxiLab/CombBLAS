@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _WCC_H_
-#define _WCC_H_
+#pragma once
 
 #include <stdint.h>
 
@@ -65,4 +64,3 @@ int wcc_output(dist_graph_t* g, uint64_t* wcc, char* output_file);
 int wcc_dist(dist_graph_t *g, mpi_data_t* comm, queue_data_t* q, 
              uint64_t root, char* output_file);
 
-#endif

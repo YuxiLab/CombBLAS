@@ -27,8 +27,7 @@
  */
 
 
-#ifndef VEC_ITERATOR_H
-#define VEC_ITERATOR_H
+#pragma once
 
 #include "container/FullyDistVec.h"
 #include "container/FullyDistSpVec.h"
@@ -244,4 +243,3 @@ class SparseVectorLocalIterator: public VectorLocalIterator<IT, NT>
 
 }
 
-#endif

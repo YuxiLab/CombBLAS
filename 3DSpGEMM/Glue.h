@@ -1,3 +1,4 @@
+#pragma once
 extern double comm_bcast;
 extern double comm_reduce;
 extern double comm_split;

@@ -20,8 +20,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 */
 
-#ifndef PSORT_SEQSORT_H
-#define PSORT_SEQSORT_H
+#pragma once
 
 #include "psort_util.h"
 
@@ -73,5 +72,4 @@ namespace vpsort {
 
 }
 
-#endif /* PSORT_SEQSORT_H */
 

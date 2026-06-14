@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _SEMIRINGS_H_
-#define _SEMIRINGS_H_
+#pragma once
 
 #include <utility>
 #include <climits>
@@ -256,4 +255,3 @@ struct MinPlusSRing
 
 }
 
-#endif

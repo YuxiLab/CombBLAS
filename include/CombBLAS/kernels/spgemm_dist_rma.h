@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPGEMM_DIST_RMA_H_H
-#define COMBBLAS_KERNELS_SPGEMM_DIST_RMA_H_H
+#pragma once
 
 #include "container/SpParMat.h"
 #include "mpi/SpParHelper.h"
@@ -687,5 +686,4 @@ SpParMat<IU,typename promote_trait<NU1,NU2>::T_promote,typename promote_trait<UD
 
 }
 
-#endif
 

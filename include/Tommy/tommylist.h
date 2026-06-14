@@ -94,8 +94,7 @@
  * \endcode
  */
 
-#ifndef __TOMMYLIST_H
-#define __TOMMYLIST_H
+#pragma once
 
 #include "tommytypes.h"
 
@@ -351,5 +350,4 @@ tommy_inline void tommy_list_foreach_arg(tommy_list* list, tommy_foreach_arg_fun
 	}
 }
 
-#endif
 

@@ -1,6 +1,5 @@
 // Binary heaps using a straightforward implementation a la CLR
-#ifndef HEAP2
-#define HEAP2
+#pragma once
 // #include "util.h"
 
 template <class Key, class Value>
@@ -153,4 +152,3 @@ insert(Key k, Value v)
   data[hole].value = v;
 }
 
-#endif

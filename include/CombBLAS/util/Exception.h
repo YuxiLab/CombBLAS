@@ -26,8 +26,7 @@
  THE SOFTWARE.
  */
 
-#ifndef _EXCEPTION_H_
-#define _EXCEPTION_H_
+#pragma once
 
 #include <iostream>
 #include <exception>
@@ -44,4 +43,3 @@ class outofrangeexception: public std::exception
 
 }
 
-#endif

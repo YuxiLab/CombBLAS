@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _SP_DCCOLS_H
-#define _SP_DCCOLS_H
+#pragma once
 
 #include <iostream>
 #include <fstream>
@@ -483,4 +482,3 @@ struct create_trait< SpDCCols<OIT, ONT> , NIT, NNT >
 
 #include "container/SpDCCols.cpp"
 
-#endif

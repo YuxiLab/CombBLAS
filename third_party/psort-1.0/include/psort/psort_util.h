@@ -20,8 +20,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 */
 
-#ifndef PSORT_UTIL_H
-#define PSORT_UTIL_H
+#pragma once
 
 #include <mpi.h>
 #include <cassert>
@@ -307,4 +306,3 @@ namespace vpsort {
 }
 
 
-#endif /* PSORT_UTIL_H */

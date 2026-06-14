@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef BTRD_BINOMIAL_H
-#define BTRD_BINOMIAL_H
+#pragma once
 
 /* BTRD algorithm from pages 6--7 of "The Generation of Binomial Random */
 /* Variates" (Wolfgang Hoermann) --                                     */
@@ -26,4 +25,3 @@ size_t btrd_binomial_distribution(size_t n, double p, mrg_state* state);
 }
 #endif
 
-#endif /* BTRD_BINOMIAL_H */

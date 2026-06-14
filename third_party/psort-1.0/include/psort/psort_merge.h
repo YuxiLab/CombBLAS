@@ -20,8 +20,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 */
 
-#ifndef PSORT_MERGE_H
-#define PSORT_MERGE_H
+#pragma once
 
 #ifdef USE_FUNNEL
 #include "funnel.h"
@@ -237,4 +236,3 @@ namespace vpsort {
 }
 
 
-#endif /*PSORT_MERGE_H */

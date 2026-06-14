@@ -1,6 +1,5 @@
 // 4ary heap data structure
-#ifndef HEAP4
-#define HEAP4
+#pragma once
 #include "util.h"
 
 const unsigned long LineSize = 64; // cache line size (or multiple)
@@ -203,4 +202,3 @@ print()
   }
 }
 
-#endif

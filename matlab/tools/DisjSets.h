@@ -1,5 +1,4 @@
-#ifndef DISJ_SETS_H
-#define DISJ_SETS_H
+#pragma once
 
 // DisjSets class
 //
@@ -33,4 +32,3 @@ class DisjSets
 };
 
 #include "DisjSets.cpp"
-#endif

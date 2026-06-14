@@ -28,8 +28,7 @@
 
 
 
-#ifndef _SP_HELPER_H_
-#define _SP_HELPER_H_
+#pragma once
 
 #include <vector>
 #include <limits>
@@ -538,4 +537,3 @@ IT SpHelper::SpColByCol(const Dcsc<IT,NT1> & Adcsc, const Dcsc<IT,NT2> & Bdcsc, 
 
 }
 
-#endif

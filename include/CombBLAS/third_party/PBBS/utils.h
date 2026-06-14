@@ -20,8 +20,7 @@
 // OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 // WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-#ifndef _BENCH_UTILS_INCLUDED
-#define _BENCH_UTILS_INCLUDED
+#pragma once
 #include <iostream>
 #include <algorithm>
 #include <limits.h>
@@ -211,4 +210,3 @@ template <class E1, class E2>
 
 }
 
-#endif // _BENCH_UTILS_INCLUDED

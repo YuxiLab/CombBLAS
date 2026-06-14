@@ -1,5 +1,4 @@
-#ifndef BP_MAXIMAL_MATCHING_H
-#define BP_MAXIMAL_MATCHING_H
+#pragma once
 
 #include "CombBLAS/CombBLAS.h"
 #include <iostream>
@@ -439,5 +438,4 @@ bool isMaximalmatching(Par_DCSC_Bool & A, FullyDistVec<IT,NT> & mateRow2Col, Ful
 
 }
 
-#endif
 

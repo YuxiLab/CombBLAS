@@ -28,8 +28,7 @@
  */
 
 
-#ifndef BITMAPFRINGE_H
-#define BITMAPFRINGE_H
+#pragma once
 
 // #include <algorithm>
 #include "container/BitMap.h"
@@ -220,4 +219,3 @@ class BitMapFringe {
 
 }
 
-#endif // BITMAPFRINGE_H

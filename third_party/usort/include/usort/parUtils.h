@@ -5,8 +5,7 @@
   @author Hari Sundar, hsundar@gmail.com
   */ 
 
-#ifndef __PAR_UTILS_H_
-#define __PAR_UTILS_H_
+#pragma once
 
 #define KEEP_HIGH 100
 #define KEEP_LOW  101
@@ -323,5 +322,4 @@ namespace par {
 
 #include "parUtils.tcc"
 
-#endif
 

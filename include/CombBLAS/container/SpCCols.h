@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _SP_CCOLS_H_
-#define _SP_CCOLS_H_
+#pragma once
 
 #include <cmath>
 #include "SpMat.h"	// Best to include the base class first
@@ -338,4 +337,3 @@ struct create_trait< SpCCols<OIT, ONT> , NIT, NNT >
 
 #include "container/SpCCols.cpp"
 
-#endif

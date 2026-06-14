@@ -15,8 +15,7 @@
 // along with this program; if not, write to the Free Software
 // Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA
 
-#ifndef FUNNEL_H_INCLUDED__
-#define FUNNEL_H_INCLUDED__
+#pragma once
 
 #include <cassert>
 #include <memory>
@@ -434,4 +433,3 @@ private:
 } // namespace iosort
 
 #include "funnel.timpl.h"
-#endif // FUNNEL_H_INCLUDED__

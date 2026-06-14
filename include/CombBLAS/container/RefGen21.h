@@ -32,8 +32,7 @@
  * Deterministic vertex scrambling functions from V2.1 of the reference implementation
  **/
 
-#ifndef _REF_GEN_2_1_H_
-#define _REF_GEN_2_1_H_
+#pragma once
 
 #ifdef _STDINT_H
 	#undef _STDINT_H
@@ -320,4 +319,3 @@ public:
 
 }
 
-#endif

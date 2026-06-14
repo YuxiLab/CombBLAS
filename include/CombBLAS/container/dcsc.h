@@ -28,8 +28,7 @@
  */
 
 
-#ifndef _DCSC_H
-#define _DCSC_H
+#pragma once
 
 #include <cstdlib>
 #include <vector>
@@ -139,4 +138,3 @@ private:
 
 #include "container/dcsc.cpp"
 
-#endif

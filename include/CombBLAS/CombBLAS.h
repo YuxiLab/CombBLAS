@@ -15,8 +15,7 @@ NOTICE.  This Software was developed under funding from the U.S. Department of E
  */
 
 
-#ifndef COMBBLAS_H
-#define COMBBLAS_H
+#pragma once
 
 // These macros should be defined before stdint.h is included
 #ifndef __STDC_CONSTANT_MACROS
@@ -148,4 +147,3 @@ class EWiseExtToPlainAdapter
 #include "mpi/MPIOp.h"
 #include "mpi/MPIType.h"
 
-#endif

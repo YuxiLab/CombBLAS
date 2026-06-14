@@ -6,8 +6,7 @@
 //
 //
 
-#ifndef MatchingDefs_h
-#define MatchingDefs_h
+#pragma once
 
 #include "CombBLAS/CombBLAS.h"
 #include <iostream>
@@ -163,4 +162,3 @@ struct WeightMaxMMSR
 
 }
 
-#endif /* MatchingDefs_h */

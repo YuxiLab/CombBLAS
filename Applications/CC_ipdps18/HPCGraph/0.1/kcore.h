@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _KCORE_H_
-#define _KCORE_H_
+#pragma once
 
 #include "dist_graph.h"
 #include "comms.h"
@@ -59,4 +58,3 @@ int kcore_verify(dist_graph_t* g, uint64_t* kcores, uint64_t num_to_output);
 int kcore_dist(dist_graph_t* g, mpi_data_t* comm, queue_data_t* q,
                uint32_t num_iter, char* output_file, bool run_approx);
 
-#endif

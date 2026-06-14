@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPMV_DIST_H_H
-#define COMBBLAS_KERNELS_SPMV_DIST_H_H
+#pragma once
 
 #include "container/SpParMat.h"
 #include "mpi/SpParHelper.h"
@@ -124,4 +123,3 @@ FullyDistVec<IU,typename promote_trait<NUM,NUV>::T_promote>  SpMV
 
 } // namespace combblas
 
-#endif

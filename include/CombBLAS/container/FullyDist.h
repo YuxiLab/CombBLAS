@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _FULLY_DIST_H
-#define _FULLY_DIST_H
+#pragma once
 
 #include <iostream>
 #include <algorithm>
@@ -277,4 +276,3 @@ IT FullyDist<IT,NT,typename combblas::disable_if< combblas::is_boolean<NT>::valu
 
 }
 
-#endif

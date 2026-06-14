@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _LOC_ARR_H_
-#define _LOC_ARR_H_
+#pragma once
 
 namespace combblas {
 
@@ -59,5 +58,4 @@ struct Arr
 
 }
 
-#endif
 

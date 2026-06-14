@@ -28,8 +28,7 @@
  */
 
 
-#ifndef BITMAPCAROUSEL_H
-#define BITMAPCAROUSEL_H
+#pragma once
 
 // #include <algorithm>
 #include "container/BitMap.h"
@@ -189,4 +188,3 @@ private:
 
 }
 
-#endif // BITMAPCAROUSEL_H

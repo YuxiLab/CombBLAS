@@ -31,8 +31,7 @@
  * Operations used in parallel reductions and scans
  **/
 
-#ifndef _OPERATIONS_H_
-#define _OPERATIONS_H_
+#pragma once
 
 #include <iostream>
 #include <functional>
@@ -296,6 +295,5 @@ struct bitwise_xor
 
 
 
-#endif
 
 

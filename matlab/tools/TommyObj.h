@@ -1,5 +1,4 @@
-#ifndef _TOMMY_OBJ_H_
-#define _TOMMY_OBJ_H_
+#pragma once
 
 #include "compress_string.h"
 #include "Tommy/tommyhashdyn.h"
@@ -35,4 +34,3 @@ int compare(const void* arg, const void* obj)
     return *(const string*)arg != ((const tommy_object *)obj)->getIndex();
 }
 
-#endif

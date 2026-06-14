@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _LABELPROP_H_
-#define _LABELPROP_H_
+#pragma once
 
 #include "dist_graph.h"
 #include "comms.h"
@@ -60,4 +59,3 @@ int labelprop_output(dist_graph_t* g, uint64_t* labels, char* output_file);
 int labelprop_dist(dist_graph_t* g, mpi_data_t* comm, 
                    uint32_t num_iter, char* output_file);
 
-#endif

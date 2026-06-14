@@ -1,6 +1,5 @@
 // 4ary heap data structure
-#ifndef HEAP2
-#define HEAP2
+#pragma once
 #include "util.h"
 
 template <class Key, class Value>
@@ -166,4 +165,3 @@ insert(Key k, Value v)
   dat[hole].value = v;
 }
 
-#endif

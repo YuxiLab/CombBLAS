@@ -1,6 +1,5 @@
 // hierarchical memory priority queue data structure
-#ifndef KNHEAP
-#define KNHEAP
+#pragma once
 #include "util.h"
 
 const int KNBufferSize1 = 32; 	// equalize procedure call overheads etc. 
@@ -328,4 +327,3 @@ inline  void  KNHeap<Key, Value>::insert(Key k, Value v) {
   if (insertHeap.getSize() == KNN) { emptyInsertHeap(); }
   insertHeap.insert(k, v);
 }
-#endif

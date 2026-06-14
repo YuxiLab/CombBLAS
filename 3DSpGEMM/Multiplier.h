@@ -1,5 +1,4 @@
-#ifndef _MULTIPLIER_H_
-#define _MULTIPLIER_H_
+#pragma once
 
 #include "CombBLAS/CombBLAS.h"
 #include "CCGrid.h"
@@ -62,4 +61,3 @@ SpDCCols<IT, NT>* multiply(SpDCCols<IT, NT> & splitA, SpDCCols<IT, NT> & splitB,
 
 }
 
-#endif

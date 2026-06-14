@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _DIST_GRAPH_H_
-#define _DIST_GRAPH_H_
+#pragma once
 
 #include <stdint.h>
 
@@ -120,4 +119,3 @@ int repart_graph(dist_graph_t*g, mpi_data_t* comm, int32_t* local_parts);
 int get_max_degree_vert(dist_graph_t *g);
 
 
-#endif

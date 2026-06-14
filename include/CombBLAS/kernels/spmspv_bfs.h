@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPMSPV_BFS_H_H
-#define COMBBLAS_KERNELS_SPMSPV_BFS_H_H
+#pragma once
 
 #include "container/SpParMat.h"
 #include "mpi/SpParHelper.h"
@@ -555,4 +554,3 @@ void BottomUpStep(SpParMat<IT,bool,UDER> & A, FullyDistSpVec<IT,VT> & x, BitMapF
 
 }
 
-#endif

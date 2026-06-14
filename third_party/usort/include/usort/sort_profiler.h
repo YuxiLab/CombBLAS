@@ -1,5 +1,4 @@
-#ifndef SORT_PROFILER_H_1CK8Y26
-#define SORT_PROFILER_H_1CK8Y26
+#pragma once
 
 class sort_profiler_t
 {
@@ -40,4 +39,3 @@ extern sort_profiler_t				sort_partitionw;
 
 extern long                   total_bytes;
 
-#endif /* end of include guard: SORT_PROFILER_H_1CK8Y26 */

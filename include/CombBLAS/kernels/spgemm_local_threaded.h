@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPGEMM_LOCAL_THREADED_H_H
-#define COMBBLAS_KERNELS_SPGEMM_LOCAL_THREADED_H_H
+#pragma once
 
 #include "container/SpMat.h"
 #include "container/SpHelper.h"
@@ -150,4 +149,3 @@ SpTuples<IT, NTO> * LocalSpGEMM
 
 }
 
-#endif

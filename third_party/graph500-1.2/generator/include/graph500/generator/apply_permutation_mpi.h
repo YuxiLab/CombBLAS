@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef APPLY_PERMUTATION_MPI_H
-#define APPLY_PERMUTATION_MPI_H
+#pragma once
 
 #ifdef GRAPH_GENERATOR_MPI
 
@@ -35,4 +34,3 @@ void apply_permutation_mpi(MPI_Comm comm, const int64_t local_perm_size, const i
 
 #endif /* GRAPH_GENERATOR_MPI */
 
-#endif /* APPLY_PERMUTATION_MPI_H */

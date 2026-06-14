@@ -3,8 +3,7 @@
  * Kept for use during future needs (if any)
  */
 
-#ifndef _OLD_REDUCTIONS_H_
-#define _OLD_REDUCTIONS_H_
+#pragma once
 
 // localmerged is invalidated in all processes after this redursive function
 // globalmerged is valid only in fibWorld root (0) upon exit
@@ -225,6 +224,5 @@ void ParallelReduce_Alltoall(MPI_Comm & fibWorld, tuple<IT,IT,NT> * & localmerge
     localmerged  = NULL;
 }
 
-#endif
 
 

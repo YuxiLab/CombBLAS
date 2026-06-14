@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _MEMORY_POOL_H
-#define _MEMORY_POOL_H
+#pragma once
 
 #include <iostream>
 #include <list>
@@ -83,4 +82,3 @@ private:
 
 }
 
-#endif

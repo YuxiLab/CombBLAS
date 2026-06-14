@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _HARMONIC_H_
-#define _HARMONIC_H_
+#pragma once
 
 #include "dist_graph.h"
 #include "comms.h"
@@ -63,4 +62,3 @@ int harmonic_dist(dist_graph_t *g, mpi_data_t* comm, queue_data_t* q,
                   char* output_file, 
                   uint64_t num_to_output, uint64_t* input_list);
 
-#endif

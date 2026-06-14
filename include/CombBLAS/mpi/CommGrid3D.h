@@ -1,5 +1,4 @@
-#ifndef _COMM_GRID_3D_H_
-#define _COMM_GRID_3D_H_
+#pragma once
 
 
 using namespace std;
@@ -124,4 +123,3 @@ private:
 
 }
 
-#endif

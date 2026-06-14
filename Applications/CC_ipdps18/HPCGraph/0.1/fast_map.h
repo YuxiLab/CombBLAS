@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _FAST_MAP_H_
-#define _FAST_MAP_H_
+#pragma once
 
 #include <omp.h>
 #include <stdio.h>
@@ -164,4 +163,3 @@ inline uint64_t get_max_key(fast_map* map)
 }
 
 
-#endif

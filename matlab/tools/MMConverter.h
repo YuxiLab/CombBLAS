@@ -1,5 +1,4 @@
-#ifndef _MM_CONVERTER_
-#define _MM_CONVERTER_
+#pragma once
 
 #include <iostream>
 #include <vector>
@@ -389,5 +388,4 @@ void MMConverter(const string & filename, ofstream & dictout, const string & out
     tommy_hashdyn_done(&hashdyn);
 }
 
-#endif
 

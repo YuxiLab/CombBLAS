@@ -6,8 +6,7 @@
 *
 */
 
-#ifndef MM_IO_H
-#define MM_IO_H
+#pragma once
 
 #define MM_MAX_LINE_LENGTH 1025
 #define MatrixMarketBanner "%%MatrixMarket"
@@ -126,4 +125,3 @@ int mm_read_mtx_crd_entry(FILE *f, int *I, int *J, double *real, double *img,
 			MM_typecode matcode);
 
 
-#endif

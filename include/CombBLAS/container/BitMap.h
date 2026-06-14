@@ -27,8 +27,7 @@
  THE SOFTWARE.
  */
 
-#ifndef BITMAP_H
-#define BITMAP_H
+#pragma once
 
 #include <stdint.h>
 
@@ -165,4 +164,3 @@ class BitMap {
 
 }
 
-#endif // BITMAP_H

@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _PAR_FRIENDS_H_
-#define _PAR_FRIENDS_H_
+#pragma once
 
 #include "mpi.h"
 #include <iostream>
@@ -1495,5 +1494,4 @@ struct SelectMinxSR
 }
 
 
-#endif
 

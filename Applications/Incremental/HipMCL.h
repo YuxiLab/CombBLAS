@@ -1,3 +1,4 @@
+#pragma once
 #include <mpi.h>
 #include <sys/time.h>
 #include <iostream>

@@ -1,5 +1,4 @@
-#ifndef __DTYPES_H_
-#define __DTYPES_H_
+#pragma once
 
 #include <mpi.h>
 #include <complex>
@@ -197,5 +196,4 @@ to this user-defined datatype.
 
 } //end namespace
 
-#endif
 

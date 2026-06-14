@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPGEMM_LOCAL_TUPLES_H_H
-#define COMBBLAS_KERNELS_SPGEMM_LOCAL_TUPLES_H_H
+#pragma once
 
 #include "container/SpMat.h"
 #include "container/SpHelper.h"
@@ -726,4 +725,3 @@ SpDCCols<IU,RETT> EWiseApply (const SpDCCols<IU,NU1> & A, const SpDCCols<IU,NU2>
 
 } // namespace combblas
 
-#endif

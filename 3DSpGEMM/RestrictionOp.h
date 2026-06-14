@@ -1,5 +1,4 @@
-#ifndef RESTRICTION_OP_H
-#define RESTRICTION_OP_H
+#pragma once
 
 //#define DETERMINISTIC
 #include "CombBLAS/CombBLAS.h"
@@ -423,5 +422,4 @@ void RestrictionOp( CCGrid & CMG, SpDCCols<IT, NT> * localmat, SpDCCols<IT, NT> 
 
 }
 
-#endif
 

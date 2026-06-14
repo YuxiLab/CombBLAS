@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _SP_DEFS_H_
-#define _SP_DEFS_H_
+#pragma once
 
 #ifndef __STDC_CONSTANT_MACROS
 #define __STDC_CONSTANT_MACROS
@@ -132,4 +131,3 @@ Row
 
 }
 
-#endif

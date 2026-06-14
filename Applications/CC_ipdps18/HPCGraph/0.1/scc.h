@@ -43,8 +43,7 @@
 //@HEADER
 */
 
-#ifndef _SCC_H_
-#define _SCC_H_
+#pragma once
 
 #include <stdint.h>
 
@@ -68,4 +67,3 @@ int scc_output(dist_graph_t* g, uint64_t* scc, char* output_file);
 int scc_dist(dist_graph_t *g, mpi_data_t* comm, queue_data_t* q, 
              uint64_t root, char* output_file);
 
-#endif

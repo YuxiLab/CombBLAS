@@ -1,5 +1,4 @@
-#ifndef HASH_H
-#define HASH_H
+#pragma once
 
 #include <stdint.h> /* Replace with <stdint.h> if appropriate */
 #undef get16bits
@@ -22,4 +21,3 @@ void MurmurHash3_x64_64 ( const void * key, int len, uint32_t seed, void * out )
 
 }
 
-#endif

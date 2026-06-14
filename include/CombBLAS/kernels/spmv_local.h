@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPMV_LOCAL_H_H
-#define COMBBLAS_KERNELS_SPMV_LOCAL_H_H
+#pragma once
 
 #include "container/SpMat.h"
 #include "container/SpHelper.h"
@@ -189,4 +188,3 @@ void BooleanRowSplit(SpDCCols<IU, bool> & A, int numsplits)
 
 } // namespace combblas
 
-#endif

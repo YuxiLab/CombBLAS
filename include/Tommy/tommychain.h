@@ -33,8 +33,7 @@
  * Do not use this directly. Use lists instead.
  */
 
-#ifndef __TOMMYCHAIN_H
-#define __TOMMYCHAIN_H
+#pragma once
 
 #include "tommytypes.h"
 
@@ -220,5 +219,4 @@ tommy_inline void tommy_chain_mergesort(tommy_chain* chain, tommy_compare_func* 
 	*chain = bit[i];
 }
 
-#endif
 

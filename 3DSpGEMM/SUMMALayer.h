@@ -1,5 +1,4 @@
-#ifndef _SUMMA_LAYER_H_
-#define _SUMMA_LAYER_H_
+#pragma once
 
 #include <mpi.h>
 #include <sys/time.h> 
@@ -97,4 +96,3 @@ void SUMMALayer (SpDCCols<IT,NT> & SplitA, SpDCCols<IT,NT> & SplitB, std::vector
 
 }
 
-#endif

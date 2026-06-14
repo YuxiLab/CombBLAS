@@ -1,5 +1,4 @@
-#ifndef _CC_GRID_
-#define _CC_GRID_
+#pragma once
 
 namespace combblas {
 
@@ -46,4 +45,3 @@ public:
 
 }
 
-#endif

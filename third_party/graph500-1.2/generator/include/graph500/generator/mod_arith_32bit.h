@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef MOD_ARITH_32BIT_H
-#define MOD_ARITH_32BIT_H
+#pragma once
 
 #include <stdint.h>
 #include <assert.h>
@@ -111,4 +110,3 @@ static inline uint_fast32_t mod_mac_y(uint_fast32_t sum, uint_fast32_t a) {
   return mod_mac(sum, a, 104480);
 }
 
-#endif /* MOD_ARITH_32BIT_H */

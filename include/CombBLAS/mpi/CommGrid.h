@@ -26,8 +26,7 @@
  THE SOFTWARE.
  */
 
-#ifndef _COMM_GRID_H_
-#define _COMM_GRID_H_
+#pragma once
 
 #include <iostream>
 #include <cmath>
@@ -167,4 +166,3 @@ private:
 
 }
 
-#endif

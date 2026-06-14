@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef COMMON_H
-#define COMMON_H
+#pragma once
 
 #include <stdint.h>
 #include <stddef.h>
@@ -64,4 +63,3 @@ void run_mpi_bfs(const csr_graph* const g, int64_t root, int64_t* pred, int64_t*
 }
 #endif
 
-#endif /* COMMON_H */

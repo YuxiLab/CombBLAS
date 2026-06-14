@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef MAKE_GRAPH_H
-#define MAKE_GRAPH_H
+#pragma once
 
 #include <stdint.h>
 
@@ -49,4 +48,3 @@ void make_random_numbers(
 }
 #endif
 
-#endif /* MAKE_GRAPH_H */

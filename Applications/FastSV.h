@@ -1,3 +1,4 @@
+#pragma once
 #include <mpi.h>
 
 // These macros should be defined before stdint.h is included

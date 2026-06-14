@@ -1,5 +1,4 @@
-#ifndef _REDUCTIONS_H_
-#define _REDUCTIONS_H_
+#pragma once
 
 
 #include <mpi.h>
@@ -156,6 +155,5 @@ SpDCCols<IT,NT> * ReduceAll_threaded(std::vector< SpTuples<IT,NT>* > & unreduced
 
 }
 
-#endif
 
 

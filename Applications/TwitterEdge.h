@@ -1,5 +1,4 @@
-#ifndef _TWITTER_EDGE_
-#define _TWITTER_EDGE_
+#pragma once
 
 #include <iostream>
 #include <ctime>
@@ -460,4 +459,3 @@ MPI_Op LatestRetwitterSelect2nd::MPI_SEL2NDADD;
 
 
 
-#endif

@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _FULLY_DIST_VEC_H_
-#define _FULLY_DIST_VEC_H_
+#pragma once
 
 #include <iostream>
 #include <fstream>
@@ -337,5 +336,4 @@ private:
 
 #include "container/FullyDistVec.cpp"
 
-#endif
 

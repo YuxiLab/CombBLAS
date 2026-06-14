@@ -26,8 +26,7 @@
  THE SOFTWARE.
  */
 
-#ifndef _DIST_EDGE_LIST_H_
-#define _DIST_EDGE_LIST_H_
+#pragma once
 
 #include <iostream>
 #include <fstream>
@@ -128,4 +127,3 @@ void PermEdges(DistEdgeList<IU> & DEL);
 
 #include "container/DistEdgeList.cpp"
 
-#endif

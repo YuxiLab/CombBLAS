@@ -27,8 +27,7 @@
  */
 
 
-#ifndef _HEAP_ENTRY_H
-#define _HEAP_ENTRY_H
+#pragma once
 
 namespace combblas {
 
@@ -57,5 +56,4 @@ public:
 
 }
 
-#endif
 

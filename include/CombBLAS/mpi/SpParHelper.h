@@ -31,8 +31,7 @@
  * Functions that are used by multiple parallel matrix classes, but don't need the "this" pointer
  **/
 
-#ifndef _SP_PAR_HELPER_H_
-#define _SP_PAR_HELPER_H_
+#pragma once
 
 #include <vector>
 #include <array>
@@ -118,4 +117,3 @@ public:
 
 #include "mpi/SpParHelper.cpp"
 
-#endif

@@ -1,7 +1,6 @@
 
 
-#ifndef _SP_SEMANTIC_GRAPH_H_
-#define _SP_SEMANTIC_GRAPH_H_
+#pragma once
 
 #include <iostream>
 #include <fstream>
@@ -42,4 +41,3 @@ private:
 
 }
 
-#endif

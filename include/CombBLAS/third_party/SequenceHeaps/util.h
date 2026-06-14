@@ -8,6 +8,7 @@
 // some little utilities for debugging adapted
 // to the paros conventions
 
+#pragma once
 #include <iostream>
 
 #ifndef UTIL

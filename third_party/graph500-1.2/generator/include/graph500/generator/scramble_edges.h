@@ -7,8 +7,7 @@
 /*  Authors: Jeremiah Willcock                                             */
 /*           Andrew Lumsdaine                                              */
 
-#ifndef SCRAMBLE_EDGES_H
-#define SCRAMBLE_EDGES_H
+#pragma once
 
 #include <stdint.h>
 #include "splittable_mrg.h"
@@ -39,4 +38,3 @@ void scramble_edges_mpi(MPI_Comm comm,
 }
 #endif
 
-#endif /* SCRAMBLE_EDGES_H */

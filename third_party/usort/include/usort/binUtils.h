@@ -5,8 +5,7 @@
   @author Hari Sundar, hsundar@gmail.com 
   */
 
-#ifndef __BIN_UTILS_H_
-#define __BIN_UTILS_H_
+#pragma once
 #include <vector>
 
 /**
@@ -65,4 +64,3 @@ namespace binOp{
 
 }//end namespace
 
-#endif

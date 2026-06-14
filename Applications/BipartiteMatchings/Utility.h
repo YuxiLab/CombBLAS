@@ -1,5 +1,4 @@
-#ifndef BP_UTILITY_H
-#define BP_UTILITY_H
+#pragma once
 
 #include "CombBLAS/CombBLAS.h"
 
@@ -246,5 +245,4 @@ void Symmetricize(PARMAT & A)
 
 }
 
-#endif
 

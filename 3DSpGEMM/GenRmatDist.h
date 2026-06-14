@@ -1,5 +1,4 @@
-#ifndef _GEN_RMAT_DIST_H_
-#define _GEN_RMAT_DIST_H_
+#pragma once
 
 #include <mpi.h>
 #include <sys/time.h> 
@@ -136,4 +135,3 @@ void Generator(unsigned scale, unsigned EDGEFACTOR, double initiator[4], CCGrid 
 
 }
 
-#endif

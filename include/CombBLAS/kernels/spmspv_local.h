@@ -1,5 +1,4 @@
-#ifndef COMBBLAS_KERNELS_SPMSPV_LOCAL_H_H
-#define COMBBLAS_KERNELS_SPMSPV_LOCAL_H_H
+#pragma once
 
 #include "container/PreAllocatedSPA.h"
 #include "container/Deleter.h"
@@ -1141,4 +1140,3 @@ void generic_gespmv (const SpMat<IU,NUM,DER> & A, const int32_t * indx, const IV
 
 } // namespace combblas
 
-#endif

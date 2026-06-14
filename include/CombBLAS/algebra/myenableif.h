@@ -1,5 +1,4 @@
-#ifndef _MY_ENABLE_IF_
-#define _MY_ENABLE_IF_
+#pragma once
 
 namespace combblas {
 // ABAB: A simple enable_if construct for now
@@ -13,5 +12,4 @@ template <typename T> struct is_boolean { static const bool value = false; };
 template <> struct is_boolean<bool> { static const bool value = true; };
 }
 
-#endif
 
